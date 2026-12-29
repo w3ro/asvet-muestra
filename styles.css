@@ -113,3 +113,7 @@ h1, h2, h3 { font-family: var(--font-heading); line-height: 1.08; text-wrap: bal
 @media (max-width: 22rem) { .navbar_component { gap: 0.75rem; } .navbar_logo { font-size: 1.15rem; } }
 
 .navbar_logo { padding-block: 0.5rem; }
+
+.navbar_logo { display: flex; align-items: center; gap: 0.6rem; }
+.navbar_icon { flex: none; width: 1.9rem; height: 1.9rem; fill: #2f4a33; transition: transform 0.3s; }
+@media (hover: hover) { .navbar_logo:hover .navbar_icon { transform: rotate(-12deg) scale(1.1); } }
